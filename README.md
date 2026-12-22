@@ -3,17 +3,17 @@
 Sistem operasi ringan berbasis Debian 13 yang bekerja langsung dari terminal, untuk laptop, komputer lab, dan
 komputer lama.
 
-**[Unduh ZedOS 1.0.0](https://github.com/zulfikriyahya/zedos/releases/tag/v1.0.0)** (ISO 1,8 GB, amd64, UEFI dan BIOS)
+**[Unduh ZedOS 1.0.1](https://github.com/zulfikriyahya/zedos/releases/tag/v1.0.1)** (ISO 1,8 GB, amd64, UEFI dan BIOS)
 
 ## Periksa keutuhan unduhan
 
-Simpan `ZedOS-1.0.0-amd64.iso` dan `ZedOS-1.0.0-amd64.iso.sha256` di folder yang sama, lalu jalankan:
+Simpan `ZedOS-1.0.1-amd64.iso` dan `ZedOS-1.0.1-amd64.iso.sha256` di folder yang sama, lalu jalankan:
 
 ```sh
-sha256sum -c ZedOS-1.0.0-amd64.iso.sha256
+sha256sum -c ZedOS-1.0.1-amd64.iso.sha256
 ```
 
-Di Windows, jalankan `certutil -hashfile ZedOS-1.0.0-amd64.iso SHA256` dan cocokkan hasilnya.
+Di Windows, jalankan `certutil -hashfile ZedOS-1.0.1-amd64.iso SHA256` dan cocokkan hasilnya.
 
 ## Persyaratan
 
@@ -59,7 +59,7 @@ Semua data di flashdisk akan terhapus.
 namanya benar, karena isi perangkat itu akan dihapus.
 
 ```sh
-sudo dd if=ZedOS-1.0.0-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
+sudo dd if=ZedOS-1.0.1-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
 ```
 
 ## 2. Nyalakan dari flashdisk
