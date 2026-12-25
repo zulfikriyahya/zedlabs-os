@@ -3,7 +3,7 @@
 Sistem operasi ringan berbasis Debian 13 yang bekerja langsung dari terminal, untuk laptop, komputer lab, dan
 komputer lama.
 
-**[Unduh ZedOS 1.0.1](https://github.com/zulfikriyahya/zedos/releases/tag/v1.0.1)** (ISO 1,8 GB, amd64, UEFI dan BIOS)
+**[Unduh ZedOS 1.0.1](https://github.com/zulfikriyahya/zedlabs-os/releases/tag/v1.0.1)** (ISO 1,8 GB, amd64, UEFI dan BIOS)
 
 ## Periksa keutuhan unduhan
 

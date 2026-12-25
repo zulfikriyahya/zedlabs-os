@@ -1,5 +1,9 @@
 # Changelog
 
+## Belum dirilis (2026-12-25)
+
+- Tautan unduhan di README mengikuti nama repo baru `zulfikriyahya/zedlabs-os`.
+
 ## 1.0.1 (2026-12-23)
 
 - Bantuan `?` hanya menampilkan perintah yang tersedia di komputer itu.
