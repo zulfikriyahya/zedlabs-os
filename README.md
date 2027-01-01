@@ -3,17 +3,17 @@
 Sistem operasi ringan berbasis Debian 13 yang bekerja langsung dari terminal, untuk laptop, komputer lab, dan
 komputer lama.
 
-**[Unduh ZedOS 1.0.1](https://github.com/zulfikriyahya/zedlabs-os/releases/tag/v1.0.1)** (ISO 1,8 GB, amd64, UEFI dan BIOS)
+**[Unduh ZedOS 1.1.0](https://repos.zedlabs.id/zedos/)** (ISO 2,5 GB, amd64, UEFI dan BIOS)
 
 ## Periksa keutuhan unduhan
 
-Simpan `ZedOS-1.0.1-amd64.iso` dan `ZedOS-1.0.1-amd64.iso.sha256` di folder yang sama, lalu jalankan:
+Simpan `ZedOS-1.1.0-amd64.iso` dan `ZedOS-1.1.0-amd64.iso.sha256` di folder yang sama, lalu jalankan:
 
 ```sh
-sha256sum -c ZedOS-1.0.1-amd64.iso.sha256
+sha256sum -c ZedOS-1.1.0-amd64.iso.sha256
 ```
 
-Di Windows, jalankan `certutil -hashfile ZedOS-1.0.1-amd64.iso SHA256` dan cocokkan hasilnya.
+Di Windows, jalankan `certutil -hashfile ZedOS-1.1.0-amd64.iso SHA256` dan cocokkan hasilnya.
 
 ## Persyaratan
 
@@ -34,9 +34,11 @@ terbiasa mengetik perintah.
 
 ## Yang sudah tersedia
 
-- Peramban ZedLabs Browser dan Chromium, LibreOffice Writer dan Calc, Inkscape, pembaca PDF, serta
+- Peramban ZedBrowser dan Chromium, LibreOffice Writer dan Calc, Inkscape, pembaca PDF, serta
   pemutar video dan musik.
-- Alat pengembangan: Git, GCC dan Clang, Go, Python 3, serta Neovim.
+- ZedLink untuk layar, cadangan, dan berkas ponsel Android lewat USB.
+- Alat pengembangan: Git, GCC dan Clang, Go, Node.js, Python 3, PHP, serta Neovim.
+- Basis data PostgreSQL dan Redis, serta asisten kode Codex yang meminta Anda masuk dengan akun sendiri.
 - Prompt yang menampilkan pemakaian CPU, GPU, RAM, jaringan, dan baterai.
 - Enam layar kerja terpisah (TTY1 sampai TTY6).
 - Dukungan pencetak, pemindai, Bluetooth, dan Wi-Fi.
@@ -59,7 +61,7 @@ Semua data di flashdisk akan terhapus.
 namanya benar, karena isi perangkat itu akan dihapus.
 
 ```sh
-sudo dd if=ZedOS-1.0.1-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
+sudo dd if=ZedOS-1.1.0-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync
 ```
 
 ## 2. Nyalakan dari flashdisk

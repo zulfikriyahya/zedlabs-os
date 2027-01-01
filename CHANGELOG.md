@@ -1,8 +1,13 @@
 # Changelog
 
-## Belum dirilis (2026-12-25)
+## 1.1.0 (2027-01-01)
 
-- Tautan unduhan di README mengikuti nama repo baru `zulfikriyahya/zedlabs-os`.
+- Gestur touchpad untuk volume, bisu, dan kecerahan layar.
+- ZedBrowser 0.18.2 dan ZedLink 1.0.0 (pengganti ZEDLABS Android).
+- Node.js, Redis, Codex, PostgreSQL, dan PHP siap pakai. Tidak ada akun atau kredensial yang disertakan.
+- Pemasangan lewat jaringan untuk komputer dengan RAM 2 GB, serta perintah baru untuk disk, pemeriksaan, dan pencadangan.
+- Perbaikan SSH yang gagal menyala dan sambungan ponsel USB yang terputus berulang.
+- ISO diunduh dari repos.zedlabs.id. Repo ini memakai nama `zulfikriyahya/zedlabs-os`.
 
 ## 1.0.1 (2026-12-23)
 
